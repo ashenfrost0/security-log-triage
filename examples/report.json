@@ -1,0 +1,56 @@
+{
+  "events_analyzed": 12,
+  "alert_counts": {
+    "repeated_failures": 1,
+    "multiple_accounts": 1,
+    "success_after_failures": 1
+  },
+  "alerts": [
+    {
+      "rule": "repeated_failures",
+      "severity": "medium",
+      "source_ip": "192.0.2.14",
+      "account": "operator",
+      "observed_at": "2026-01-01T09:04:00+00:00",
+      "distinct_failed_accounts": 1,
+      "evidence_event_ids": [
+        "e01",
+        "e02",
+        "e03",
+        "e04",
+        "e05"
+      ]
+    },
+    {
+      "rule": "multiple_accounts",
+      "severity": "medium",
+      "source_ip": "198.51.100.53",
+      "account": null,
+      "observed_at": "2026-01-01T09:04:00+00:00",
+      "distinct_failed_accounts": 5,
+      "evidence_event_ids": [
+        "e07",
+        "e08",
+        "e09",
+        "e10",
+        "e11"
+      ]
+    },
+    {
+      "rule": "success_after_failures",
+      "severity": "high",
+      "source_ip": "192.0.2.14",
+      "account": "operator",
+      "observed_at": "2026-01-01T09:05:00+00:00",
+      "distinct_failed_accounts": 1,
+      "evidence_event_ids": [
+        "e01",
+        "e02",
+        "e03",
+        "e04",
+        "e05",
+        "e06"
+      ]
+    }
+  ]
+}
